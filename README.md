@@ -15,12 +15,6 @@ Desde la raiz del proyecto, crea el entorno con:
 conda env create -f enviroment.yml
 ```
 
-Si el entorno ya existe y quieres actualizarlo:
-
-```bash
-conda env update -f enviroment.yml --prune
-```
-
 ## 2. Activar el entorno
 
 ```bash
@@ -33,7 +27,3 @@ Luego abre:
 
 Selecciona el kernel `Python (programacion-cientifica)` y ejecuta las celdas en orden.
 
-## 5. Nota sobre carga de datos
-
-El notebook intenta cargar el dataset desde Hugging Face (`heliosbrahma/mental_health_chatbot_dataset`).
-Si falla por conectividad, usa el CSV local disponible en el proyecto (ruta esperada por el notebook).
