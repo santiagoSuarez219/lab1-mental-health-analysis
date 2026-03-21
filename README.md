@@ -1,29 +1,30 @@
-# Mental Health Analysis - Laboratorio
+# Mental Health Analysis - Laboratory
 
-Este repositorio contiene el notebook del laboratorio de Programacion Cientifica para analisis de conversaciones en salud mental.
+This repository contains the Scientific Programming laboratory notebook for analyzing mental health conversations.
 
-## Requisitos
+## Requirements
 
-- Conda (Anaconda o Miniconda)
-- Sistema operativo macOS, Linux o Windows
+- Conda (Anaconda or Miniconda)
+- macOS, Linux, or Windows
 
-## 1. Crear el entorno virtual
+## 1. Create the virtual environment
 
-Desde la raiz del proyecto, crea el entorno con:
+From the project root, create the environment with:
 
 ```bash
 conda env create -f enviroment.yml
 ```
 
-## 2. Activar el entorno
+## 2. Activate the environment
 
 ```bash
-conda activate programacion-cientifica
+conda activate programacion-cientifica-lab-1
 ```
 
-Luego abre:
+Then open:
 
 - `notebooks/lab1.ipynb`
 
-Selecciona el kernel `Python (programacion-cientifica)` y ejecuta las celdas en orden.
+Select the `Python (programacion-cientifica-lab-1)` kernel and run the cells in order.
 
+![kernel](./public/image.png)
