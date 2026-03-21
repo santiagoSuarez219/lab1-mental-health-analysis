@@ -21,6 +21,12 @@ conda env create -f enviroment.yml
 conda activate programacion-cientifica-lab-1
 ```
 
+## 3. Open the Jupyter Notebook in VSCode (Optional)
+
+```bash
+code .
+```
+
 Then open:
 
 - `notebooks/lab1.ipynb`
